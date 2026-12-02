@@ -75,8 +75,15 @@ html { scroll-padding-top: 5rem; }   /* ankerlinks verdwijnen niet onder de head
   border-bottom-color: var(--accent);
 }
 
-/* Hamburgerknop: alleen zichtbaar als JavaScript draait (html.js) */
+/* Brede schermen (vanaf 48rem = 768px): gewoon horizontaal menu naast het logo, geen knop */
 .menuknop { display: none; }
+@media (min-width: 48rem) {
+  .kop { flex-wrap: nowrap; }
+  .menu { flex: 0 1 auto; flex-wrap: nowrap; justify-content: flex-end; }
+}
+
+/* Smalle schermen (onder 48rem) met JavaScript: hamburgerknop en uitklapmenu */
+@media (max-width: 47.99rem) {
 .js .menuknop {
   display: inline-flex;
   flex-direction: column;
@@ -127,6 +134,7 @@ html { scroll-padding-top: 5rem; }   /* ankerlinks verdwijnen niet onder de head
 .js .menu a:last-child { border-bottom: 0; }
 .js .menu a:hover { border-left-color: var(--lijn); }
 .js .menu a[aria-current="page"] { border-left-color: var(--accent); }
+}
 
 
 main, .voet {
@@ -152,5 +160,7 @@ li { margin-bottom: 0.4rem; }
 @media (min-width: 40rem) {
   .kop { padding: 0.5rem 1.5rem; }
   .logo { height: 52px; }
+}
+@media (min-width: 40rem) and (max-width: 47.99rem) {
   .js .menu { left: auto; right: 0; min-width: 16rem; border-left: 1px solid var(--lijn); }
 }
