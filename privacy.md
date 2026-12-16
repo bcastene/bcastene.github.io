@@ -7,7 +7,7 @@ permalink: /privacy.html
 
 # Privacyverklaring BC Astene
 
-Laatst bijgewerkt: 2026-12-13
+Laatst bijgewerkt: 2026-12-15
 
 ## Wie zijn we?
 
@@ -24,8 +24,8 @@ We vragen niet meer gegevens dan nodig is.
 ## Waarvoor gebruiken we ze?
 
 - Je inschrijven als lid, ook bij Badminton Vlaanderen. Zo ben je verzekerd. Dit is nodig voor je lidmaatschap.
-- Je op de hoogte houden van de werking van de club, zoals speelavonden, vrije avonden en clubactiviteiten, via e-mail. We mailen alle leden tegelijk, zonder dat leden elkaars adres zien. Dit hoort bij je lidmaatschap.
-- Het lidgeld opvolgen: betalingen koppelen aan leden en je een mail sturen dat je lidgeld ontvangen is. Dit hoort bij je lidmaatschap en bij ons gerechtvaardigd belang om de kas van de club correct bij te houden.
+- Je op de hoogte houden van de werking van de club, zoals speelavonden, vrije avonden en clubactiviteiten, via e-mail. Daarvoor zetten we je in de ledengroep van het jaar in de clubmailbox. We mailen alle leden tegelijk, zonder dat leden elkaars adres zien. Dit hoort bij je lidmaatschap.
+- Het lidgeld opvolgen: betalingen koppelen aan leden en je een mail sturen dat je lidgeld ontvangen is. Dit is ons gerechtvaardigd belang: de kas van de club correct bijhouden en je zekerheid geven dat je betaling goed aangekomen is.
 - Een attest maken dat je lid bent en lidgeld betaalde, zodat je bij je ziekenfonds een tussenkomst kan vragen. Dit hoort bij je lidmaatschap.
 - Onze administratie en de clubmailbox vlot beheren, ook met hulp van een AI-assistent (zie hieronder). Dit is ons gerechtvaardigd belang: de club draait op een klein bestuur van vrijwilligers.
 
@@ -62,8 +62,10 @@ Anthropic verwerkt deze gegevens in de Verenigde Staten. De secretaris gebruikt 
 
 - Je ledengegevens: zolang je lid bent en tot 2 jaar na het einde van het kalenderjaar waarin je lidmaatschap stopt.
 - Gegevens van je betalingen: tot 2 jaar na het einde van het kalenderjaar van de betaling.
-- Ziekenfondsattesten en bevestigingsmails over het lidgeld: tot 2 jaar na het einde van het kalenderjaar waarop ze betrekking hebben.
-- Mails en contactgegevens in de clubmailbox: die ruimen we op geregelde tijdstippen op. We bewaren ze niet langer dan nodig is voor de werking van de club.
+- Ziekenfondsattesten en bevestigingsmails over het lidgeld: tot 2 jaar na het einde van het kalenderjaar waarop ze betrekking hebben. Dat geldt ook voor het overzicht dat bijhoudt welke bevestigingsmails al gemaakt en verstuurd zijn, zodat je er geen twee krijgt.
+- Je plaats in de ledengroep van een jaar in de clubmailbox: tot het einde van het volgende kalenderjaar.
+- Je contactgegevens in de clubmailbox: zoals je ledengegevens hierboven.
+- Andere mails en contactgegevens in de clubmailbox: die ruimen we op geregelde tijdstippen op. We bewaren ze niet langer dan nodig is voor de werking van de club.
 - Back-ups volgen de bewaartermijnen van de back-up. Wat we wissen, verdwijnt dus pas na een tijd ook uit de back-ups.
 
 ## Wie heeft toegang?
@@ -76,14 +78,21 @@ Anthropic verwerkt deze gegevens in de Verenigde Staten. De secretaris gebruikt 
 
 ## Google-koppeling van de clubmailbox
 
-Onze clubmailbox is een Gmail-account. De secretaris gebruikt een koppeling met Google om mails te lezen, concepten klaar te zetten, contactgegevens op te zoeken en leden toe te voegen aan de ledengroep van de mailbox. Die koppeling werkt ook via de AI-assistent: wat de assistent via de koppeling leest, verwerkt Anthropic als dienstverlener voor ons (zie AI-assistent). Onze eigen programma's gebruiken de koppeling om de bevestigingsmails over je lidgeld en de ziekenfondsattesten als concept klaar te zetten.
+Onze clubmailbox is een Gmail-account. De secretaris gebruikt een koppeling met Google om mails te lezen, concepten klaar te zetten, contactgegevens op te zoeken en leden toe te voegen aan de ledengroep van de mailbox. Die koppeling werkt ook via de AI-assistent: wat de assistent via de koppeling leest, verwerkt Anthropic als dienstverlener voor ons (zie AI-assistent). De AI-assistent verstuurt via de koppeling niets.
 
-Via deze koppeling wordt niets verstuurd zonder dat de secretaris het nakijkt en wordt niets gepubliceerd. Gegevens gaan via deze koppeling enkel naar de dienstverleners uit deze verklaring, en niet naar andere derden. Bezoekers van deze website gebruiken die koppeling niet.
+Onze eigen programma's, zonder AI-assistent, gebruiken de koppeling voor de bevestigingsmail over je lidgeld. Na het ophalen van de bewegingen op de clubrekening werken ze automatisch:
+
+- Is je betaling duidelijk aan jou te koppelen, dan zetten ze een korte bevestigingsmail met een vaste tekst klaar, enkel naar het e-mailadres dat bij jou in de clubmailbox staat, en voegen ze je toe aan de ledengroep van het jaar.
+- De mail wordt pas na een wachttijd automatisch verstuurd. In die tijd kan de secretaris ze tegenhouden.
+- Je krijgt per jaar hoogstens één bevestigingsmail.
+- Is een betaling niet duidelijk aan één lid te koppelen, dan gebeurt er niets automatisch: de secretaris bekijkt ze zelf.
+
+De ziekenfondsattesten worden enkel als concept klaargezet; die verstuurt de secretaris zelf. Via deze koppeling wordt niets gepubliceerd. Gegevens gaan via deze koppeling enkel naar de dienstverleners uit deze verklaring, en niet naar andere derden. Bezoekers van deze website gebruiken die koppeling niet.
 
 ## Je rechten
 
 - Je mag je gegevens inkijken, laten verbeteren of laten verwijderen, en vragen dat we het gebruik ervan beperken.
-- Gebruiken we je gegevens op grond van ons gerechtvaardigd belang (zie "Waarvoor gebruiken we ze?"), dan mag je daartegen bezwaar maken om redenen die met jouw situatie te maken hebben. Dat geldt ook voor het gebruik van de AI-assistent voor jouw mails. We stoppen dan met dat gebruik, tenzij we dwingende redenen hebben die zwaarder wegen dan jouw belangen.
+- Gebruiken we je gegevens op grond van ons gerechtvaardigd belang (zie "Waarvoor gebruiken we ze?"), dan mag je daartegen bezwaar maken om redenen die met jouw situatie te maken hebben. Dat geldt ook voor de bevestigingsmail over je lidgeld en voor het gebruik van de AI-assistent voor jouw mails. We stoppen dan met dat gebruik, tenzij we dwingende redenen hebben die zwaarder wegen dan jouw belangen. Wil je geen bevestigingsmail over je lidgeld meer krijgen, antwoord dan gewoon op die mail.
 
 Mail ons via de [contactpagina](contact.html) en we regelen het. Heb je een klacht? Dan kan je terecht bij de [Gegevensbeschermingsautoriteit](https://www.gegevensbeschermingsautoriteit.be){:target="_blank" rel="noopener noreferrer"}.
 
