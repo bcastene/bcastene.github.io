@@ -4,7 +4,12 @@ layout: default
 <article class="bericht">
 <h1>{{ page.title | escape }}</h1>
 <p class="datum"><time datetime="{{ page.date | date_to_xmlschema }}">{% include datum.html datum=page.date %}</time></p>
-{% if page.beeld %}
+{% if page.volg_iconen %}
+<div class="volg-rij">
+{% include icoon-facebook.html %}
+{% include icoon-instagram.html %}
+</div>
+{% elsif page.beeld %}
 <img class="beeld" src="{{ page.beeld | relative_url }}?v=20261230-2" alt="{{ page.beeld_alt | escape }}" width="{{ page.beeld_breedte }}" height="{{ page.beeld_hoogte }}">
 {% endif %}
 {{ content }}

@@ -6,6 +6,12 @@
 {% include bericht-kort.html bericht=p met_beeld=true %}
 {% endfor %}
 </ul>
-<p><a href="{{ '/nieuws.html' | relative_url }}">Alle nieuws</a></p>
+<div class="nieuws-voet">
+<a href="{{ '/nieuws.html' | relative_url }}">Alle nieuws</a>
+<div class="volg-paar">
+{% include icoon-facebook.html %}
+{% include icoon-instagram.html %}
+</div>
+</div>
 </section>
 {% endif %}
