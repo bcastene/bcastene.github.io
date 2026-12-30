@@ -53,5 +53,3 @@ breed: true
 <p class="meer"><button type="button" id="meer-nieuws" class="knop" hidden>Oudere berichten tonen</button></p>
 <script src="{{ '/assets/nieuws.js' | relative_url }}?v=20261230-7" defer></script>
 {% endif %}
-
-<p class="rss"><a href="{{ '/feed.xml' | relative_url }}">Volg het nieuws via RSS</a></p>
