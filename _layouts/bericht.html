@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<article class="bericht">
+<h1>{{ page.title | escape }}</h1>
+<p class="datum"><time datetime="{{ page.date | date_to_xmlschema }}">{% include datum.html datum=page.date %}</time></p>
+{% if page.beeld %}
+<img class="beeld" src="{{ page.beeld | relative_url }}?v=20261230-1" alt="{{ page.beeld_alt | escape }}" width="{{ page.beeld_breedte }}" height="{{ page.beeld_hoogte }}">
+{% endif %}
+{{ content }}
+<p><a class="knop" href="{{ '/lid-worden.html' | relative_url }}">Lid worden</a></p>
+<nav class="buren" aria-label="Andere berichten">
+{% if page.previous %}
+<a class="ouder" href="{{ page.previous.url | relative_url }}"><span>Ouder</span>{{ page.previous.title | escape }}</a>
+{% endif %}
+{% if page.next %}
+<a class="nieuwer" href="{{ page.next.url | relative_url }}"><span>Nieuwer</span>{{ page.next.title | escape }}</a>
+{% endif %}
+</nav>
+<p><a href="{{ '/nieuws.html' | relative_url }}">Alle nieuws</a></p>
+</article>

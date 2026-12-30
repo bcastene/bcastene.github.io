@@ -1,0 +1,8 @@
+# Register van beelden in het nieuws. Enkel aangevuld door maak_foto.py.
+# geen_herkenbare_gezichten: door een mens nagekeken; controle.py controleert de sha256.
+- bestand: assets/nieuws/logo-bcastene.png
+  sha256: 505bd025972d9c31afeb4d6a962036f311750c5983d1a93be3c455e42cbec141
+  breedte: 1200
+  hoogte: 630
+  geen_herkenbare_gezichten: true
+  nagekeken: "2026-12-30"

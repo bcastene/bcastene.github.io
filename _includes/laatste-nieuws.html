@@ -1,0 +1,11 @@
+{% if site.posts.size > 0 %}
+<section class="laatste-nieuws" aria-labelledby="laatste-nieuws">
+<h2 id="laatste-nieuws">Laatste nieuws</h2>
+<ul class="berichten">
+{% for p in site.posts limit:2 %}
+{% include bericht-kort.html bericht=p %}
+{% endfor %}
+</ul>
+<p><a href="{{ '/nieuws.html' | relative_url }}">Alle nieuws</a></p>
+</section>
+{% endif %}

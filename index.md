@@ -9,6 +9,8 @@ permalink: /index.html
 
 Welkom bij BC Astene, een recreatieve badmintonclub uit Deinze. De club bestaat al meer dan 25 jaar en werd oorspronkelijk opgestart door De Ceder in Astene.
 
+{% include laatste-nieuws.html %}
+
 Bij ons is iedereen welkom, met of zonder ervaring. We hebben alle speelniveaus in de club en de mensen passen zich aan elkaar aan.
 
 We spelen meestal in duo's en iedereen speelt met iedereen. Het gaat om bewegen, plezier en een gezellige sfeer. We zijn geen competitieclub en willen dat ook niet worden.

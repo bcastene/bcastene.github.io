@@ -70,20 +70,20 @@ html { scroll-padding-top: 5rem; }   /* ankerlinks verdwijnen niet onder de head
   border-bottom: 3px solid transparent;
 }
 .menu a:hover { border-bottom-color: var(--lijn); }
-.menu a[aria-current="page"] {
+.menu a[aria-current] {
   font-weight: 700;
   border-bottom-color: var(--accent);
 }
 
-/* Brede schermen (vanaf 48rem = 768px): gewoon horizontaal menu naast het logo, geen knop */
+/* Brede schermen (vanaf 52rem = 832px): gewoon horizontaal menu naast het logo, geen knop */
 .menuknop { display: none; }
-@media (min-width: 48rem) {
+@media (min-width: 52rem) {
   .kop { flex-wrap: nowrap; }
   .menu { flex: 0 1 auto; flex-wrap: nowrap; justify-content: flex-end; }
 }
 
-/* Smalle schermen (onder 48rem) met JavaScript: hamburgerknop en uitklapmenu */
-@media (max-width: 47.99rem) {
+/* Smalle schermen (onder 52rem) met JavaScript: hamburgerknop en uitklapmenu */
+@media (max-width: 51.99rem) {
 .js .menuknop {
   display: inline-flex;
   flex-direction: column;
@@ -133,7 +133,7 @@ html { scroll-padding-top: 5rem; }   /* ankerlinks verdwijnen niet onder de head
 }
 .js .menu a:last-child { border-bottom: 0; }
 .js .menu a:hover { border-left-color: var(--lijn); }
-.js .menu a[aria-current="page"] { border-left-color: var(--accent); }
+.js .menu a[aria-current] { border-left-color: var(--accent); }
 }
 
 
@@ -161,6 +161,52 @@ li { margin-bottom: 0.4rem; }
   .kop { padding: 0.5rem 1.5rem; }
   .logo { height: 52px; }
 }
-@media (min-width: 40rem) and (max-width: 47.99rem) {
+/* Nieuws */
+.berichten { list-style: none; padding: 0; }
+.berichten li {
+  margin: 0 0 0.75rem;
+  padding: 0.75rem 1rem;
+  background: var(--zacht);
+  border: 1px solid var(--lijn);
+  border-radius: 6px;
+}
+.bericht-link { display: block; font-weight: 700; line-height: 1.4; }
+.datum { display: block; font-size: 0.9375rem; opacity: 0.8; }
+.intro { display: block; }
+.laatste-nieuws { margin: 1.25rem 0 1.75rem; }
+.laatste-nieuws h2 { margin: 0 0 0.5rem; }
+.bericht .datum { margin-top: -0.75rem; }
+.beeld {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem 0;
+  background: #ffffff;
+  border: 1px solid var(--lijn);
+  border-radius: 6px;
+}
+.knop {
+  display: inline-block;
+  padding: 0.65rem 1.25rem;
+  background: var(--accent);
+  color: var(--achtergrond);
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.buren {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: space-between;
+  border-top: 1px solid var(--lijn);
+  padding-top: 0.75rem;
+  margin-top: 1.5rem;
+}
+.buren a { flex: 1 1 14rem; }
+.buren span { display: block; font-size: 0.875rem; color: var(--tekst); }
+.buren .nieuwer { text-align: right; margin-left: auto; }
+
+@media (min-width: 40rem) and (max-width: 51.99rem) {
   .js .menu { left: auto; right: 0; min-width: 16rem; border-left: 1px solid var(--lijn); }
 }

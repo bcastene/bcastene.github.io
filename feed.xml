@@ -1,0 +1,23 @@
+---
+layout: null
+permalink: /feed.xml
+---
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>{{ site.title | xml_escape }}: nieuws</title>
+<link>{{ '/nieuws.html' | absolute_url }}</link>
+<description>{{ site.description | xml_escape }}</description>
+<language>nl-BE</language>
+<atom:link href="{{ '/feed.xml' | absolute_url }}" rel="self" type="application/rss+xml"/>
+{% for p in site.posts limit:20 %}
+<item>
+<title>{{ p.title | xml_escape }}</title>
+<link>{{ p.url | absolute_url }}</link>
+<guid isPermaLink="true">{{ p.url | absolute_url }}</guid>
+<pubDate>{{ p.date | date_to_rfc822 }}</pubDate>
+<description>{{ p.content | strip_html | strip | xml_escape }}</description>
+</item>
+{% endfor %}
+</channel>
+</rss>

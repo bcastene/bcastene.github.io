@@ -3,6 +3,20 @@ title: BC Astene
 description: Badminton Club Astene, een recreatieve badmintonclub uit Deinze.
 lang: nl
 markdown: kramdown
+# Volledig adres van de site (voor RSS, sitemap en deelbeeld). Aanpassen bij een eigen domein.
+url: https://bcastene.github.io
+timezone: Europe/Brussels
+# Deelbeeld voor pagina's zonder eigen beeld
+deelbeeld: /assets/nieuws/logo-bcastene.png
+
+# Nieuwsberichten staan in _posts/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: bericht
+      permalink: /nieuws/:year/:title.html
 
 # Bestanden die niet op de site mogen verschijnen
 exclude:

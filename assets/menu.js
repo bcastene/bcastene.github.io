@@ -10,9 +10,9 @@
     if (open) { menu.classList.add("open"); } else { menu.classList.remove("open"); }
   }
 
-  // Brede schermen (vanaf 48rem): gewoon menu, geen knop. Alles terug in de dichte stand
+  // Brede schermen (vanaf 52rem): gewoon menu, geen knop. Alles terug in de dichte stand
   // zodra het venster breed wordt (ook als het menu open stond).
-  var breed = window.matchMedia ? window.matchMedia("(min-width: 48rem)") : null;
+  var breed = window.matchMedia ? window.matchMedia("(min-width: 52rem)") : null;
   function opBreedte() { if (breed && breed.matches) zet(false); }
   if (breed) {
     if (breed.addEventListener) { breed.addEventListener("change", opBreedte); }

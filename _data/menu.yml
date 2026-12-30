@@ -2,6 +2,8 @@
 # url moet gelijk zijn aan de permalink in de pagina zelf.
 - title: Over de club
   url: /index.html
+- title: Nieuws
+  url: /nieuws.html
 - title: Speeluren
   url: /speeluren.html
 - title: Lid worden

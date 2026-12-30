@@ -1,0 +1,5 @@
+<li>
+<a class="bericht-link" href="{{ include.bericht.url | relative_url }}">{{ include.bericht.title | escape }}</a>
+<span class="datum">{% include datum.html datum=include.bericht.date %}</span>
+<span class="intro">{{ include.bericht.description | escape }}</span>
+</li>
