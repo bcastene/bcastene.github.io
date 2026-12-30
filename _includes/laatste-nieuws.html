@@ -3,7 +3,7 @@
 <h2 id="laatste-nieuws">Laatste nieuws</h2>
 <ul class="berichten">
 {% for p in site.posts limit:2 %}
-{% include bericht-kort.html bericht=p %}
+{% include bericht-kort.html bericht=p met_beeld=true %}
 {% endfor %}
 </ul>
 <p><a href="{{ '/nieuws.html' | relative_url }}">Alle nieuws</a></p>

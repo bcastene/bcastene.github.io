@@ -1,4 +1,11 @@
 <li>
+{% if include.met_beeld and include.bericht.beeld %}
+<div class="kaart-beeld{% if include.bericht.volg_iconen %} met-iconen{% endif %}">
+{% if include.bericht.volg_iconen %}{% include icoon-facebook.html %}{% endif %}
+<a class="kaart-foto" href="{{ include.bericht.url | relative_url }}"><img src="{{ include.bericht.beeld | relative_url }}?v=20261230-2" alt="{{ include.bericht.beeld_alt | escape }}" width="{{ include.bericht.beeld_breedte }}" height="{{ include.bericht.beeld_hoogte }}"></a>
+{% if include.bericht.volg_iconen %}{% include icoon-instagram.html %}{% endif %}
+</div>
+{% endif %}
 <a class="bericht-link" href="{{ include.bericht.url | relative_url }}">{{ include.bericht.title | escape }}</a>
 <span class="datum">{% include datum.html datum=include.bericht.date %}</span>
 <span class="intro">{{ include.bericht.description | escape }}</span>

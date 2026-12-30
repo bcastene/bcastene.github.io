@@ -170,6 +170,15 @@ li { margin-bottom: 0.4rem; }
   border: 1px solid var(--lijn);
   border-radius: 6px;
 }
+/* Beeld in een nieuwsblok: altijd volledig zichtbaar (niet bijsnijden) */
+.kaart-beeld { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-bottom: 0.75rem; }
+.kaart-foto { display: block; flex: 0 1 26rem; min-width: 0; line-height: 0; }
+.kaart-foto img { display: block; width: 100%; height: auto; background: #ffffff; border-radius: 6px; }
+.met-iconen .kaart-foto { flex-basis: 20rem; }
+.volg { flex: 0 0 44px; line-height: 0; border-radius: 10px; }
+.volg svg { display: block; }
+.volg:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
 .bericht-link { display: block; font-weight: 700; line-height: 1.4; }
 .datum { display: block; font-size: 0.9375rem; opacity: 0.8; }
 .intro { display: block; }
