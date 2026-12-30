@@ -9,7 +9,7 @@ permalink: /lid-worden.html
 
 ## Eerst proberen
 
-Je mag drie keer vrijblijvend komen proberen om te zien of de club iets voor jou is. Tijdens die proefavonden betaal je geen lidgeld, enkel het weekgeld van €1. Je bent dan nog niet verzekerd.
+Je mag drie keer vrijblijvend komen proberen om te zien of de club iets voor jou is. Tijdens die proefavonden betaal je geen lidgeld, enkel het weekgeld van €1. Ook tijdens die proefavonden ben je verzekerd via Badminton Vlaanderen. Daarvoor moet je wel verplicht je aanwezigheid registreren op het aanwezigheidsblad.
 
 Gewoon langskomen op een speelavond kan (details: zie [speeluren](speeluren.html)). Mail ons gerust vooraf, dan weten we dat je komt.
 
@@ -18,12 +18,12 @@ Gewoon langskomen op een speelavond kan (details: zie [speeluren](speeluren.html
 - Het lidgeld bedraagt €40 per persoon.
 - Daarnaast betaal je €1 per speelavond (weekgeld).
 - Ons seizoen loopt van januari tot december, maar je kan op elk moment instappen.
-- Je kan het lidgeld overschrijven of betalen via Payconiq. De QR-code vind je in de sportzaal. Betaalinfo krijg je per mail nadat je je aangemeld hebt.
+- Je kan het lidgeld overschrijven op BE60 7390 2023 1470, met je voornaam en naam als mededeling. Je kan ook betalen via Payconiq. De QR-code vind je in de sportzaal.
 - Een deel van het lidgeld kan je terugkrijgen via je ziekenfonds.
 
 ## Aansluiten
 
-Wil je lid worden? Stuur ons dan een mailtje (zie [Contact](contact.html)). Je krijgt de info over de betaling en we vragen enkele gegevens om je in te schrijven bij Badminton Vlaanderen.
+Wil je lid worden? Stuur ons dan een mailtje (zie [Contact](contact.html)). We vragen enkele gegevens om je in te schrijven bij Badminton Vlaanderen.
 
 Zodra je lidgeld betaald is, schrijft de secretaris je in bij Badminton Vlaanderen. Zo ben je verzekerd.
 
