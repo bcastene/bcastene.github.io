@@ -2,10 +2,10 @@
 <li class="nieuwskaart{% if include.groot %} uitgelicht{% endif %}">
 <a href="{{ b.url | relative_url }}">
 <span class="kaart-kader">
-{% if b.beeld and b.beeld != site.deelbeeld %}
-<img src="{{ b.beeld | relative_url }}?v=20261230-7" alt="{{ b.beeld_alt | escape }}" width="{{ b.beeld_breedte }}" height="{{ b.beeld_hoogte }}">
+{% if b.beeld %}
+<img src="{{ b.beeld | relative_url }}?v=20261230-8" alt="{{ b.beeld_alt | escape }}" width="{{ b.beeld_breedte }}" height="{{ b.beeld_hoogte }}">
 {% else %}
-<img src="{{ site.standaardbeeld | relative_url }}?v=20261230-7" alt="" width="600" height="450">
+<img src="{{ site.standaardbeeld | relative_url }}?v=20261230-8"alt="" width="600" height="450">
 {% endif %}
 </span>
 <span class="kaart-tekst">
