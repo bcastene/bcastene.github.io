@@ -16,7 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="alternate" type="application/rss+xml" title="BC Astene: nieuws" href="{{ '/feed.xml' | relative_url }}">
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261230-4">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v=20261230-7">
   <script>document.documentElement.className += " js";</script>
   <script src="{{ '/assets/mail.js' | relative_url }}?v=20261019-4" defer></script>
   <script src="{{ '/assets/menu.js' | relative_url }}?v=20261230-1" defer></script>
@@ -32,7 +32,7 @@
     </nav>
   </header>
 
-  <main>
+  <main{% if page.breed %} class="breed"{% endif %}>
     {{ content }}
   </main>
 
