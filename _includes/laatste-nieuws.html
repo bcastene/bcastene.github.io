@@ -1,17 +1,14 @@
 {% if site.posts.size > 0 %}
 <section class="laatste-nieuws" aria-labelledby="laatste-nieuws">
 <h2 id="laatste-nieuws">Laatste nieuws</h2>
-<ul class="berichten">
+<ul class="nieuwskaarten">
 {% for p in site.posts limit:2 %}
-{% include bericht-kort.html bericht=p met_beeld=true %}
+{% include nieuwskaart.html bericht=p %}
 {% endfor %}
 </ul>
 <div class="nieuws-voet">
 <a href="{{ '/nieuws.html' | relative_url }}">Alle nieuws</a>
-<div class="volg-paar">
-{% include icoon-facebook.html %}
-{% include icoon-instagram.html %}
-</div>
+{% include volg-ons.html %}
 </div>
 </section>
 {% endif %}

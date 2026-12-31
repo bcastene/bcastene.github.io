@@ -9,7 +9,7 @@ permalink: /speeluren.html
 
 ## Wanneer?
 
-Elke woensdagavond van 20 tot 23u, behalve tijdens de zomerstop (15 juli tot en met 15 augustus). Valt een van deze dagen op een woensdag, dan is er geen badminton: 1 januari, 15 augustus, 1 november, 24 december, 25 december en 31 december.
+Elke woensdagavond van 20 tot 23u, behalve tijdens de zomerstop (15 juli tot en met 15 augustus). Er is ook geen badminton als 1 januari, 1 november, 24, 25 of 31 december op een woensdag valt.
 
 ## Waar?
 

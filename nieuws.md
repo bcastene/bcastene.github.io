@@ -11,11 +11,7 @@ breed: true
 
 <div class="nieuws-kop">
 <h1>Nieuws</h1>
-<div class="volg-ons">
-<span>Volg ons</span>
-{% include icoon-facebook.html %}
-{% include icoon-instagram.html %}
-</div>
+{% include volg-ons.html %}
 </div>
 
 <ul class="nieuws-uitgelicht">

@@ -7,7 +7,7 @@ markdown: kramdown
 url: https://www.bcastene.be
 timezone: Europe/Brussels
 # Deelbeeld voor pagina's zonder eigen beeld
-deelbeeld: /assets/nieuws/logo-bcastene.png
+deelbeeld: /assets/nieuws/deelbeeld-bcastene-v2.png
 
 # Nieuwspagina: aantal berichten meteen zichtbaar (1 uitgelicht plus kaarten); de knop toont er telkens zoveel bij
 nieuws_zichtbaar: 6
