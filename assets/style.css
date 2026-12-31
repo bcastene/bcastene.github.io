@@ -40,6 +40,7 @@ a { color: var(--accent); }
   align-items: center;
   justify-content: space-between;
 }
+html { overflow-y: scroll; }
 html { scroll-padding-top: 5rem; }   /* ankerlinks verdwijnen niet onder de header */
 [id] { scroll-margin-top: 5rem; }
 .merk {
@@ -278,18 +279,10 @@ button.knop { border: 0; font: inherit; font-weight: 700; cursor: pointer; min-h
   font-weight: 700;
   text-decoration: none;
 }
-.buren {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  justify-content: space-between;
-  border-top: 1px solid var(--lijn);
-  padding-top: 0.75rem;
-  margin-top: 1.5rem;
-}
-.buren a { flex: 1 1 14rem; }
-.buren span { display: block; font-size: 0.875rem; color: var(--tekst); }
-.buren .nieuwer { text-align: right; margin-left: auto; }
+/* Bladerknoppen bovenaan een bericht: vaste maat en vaste plaats op elke berichtpagina */
+.bladeren { display: grid; grid-template-columns: 9rem 9rem; gap: 0.75rem; margin: 0; }
+.bladeren .knop { display: flex; align-items: center; justify-content: center; height: 44px; padding: 0; white-space: nowrap; }
+.bladeren .uit { background: var(--zacht); color: var(--tekst); border: 1px solid var(--lijn); opacity: 0.55; }
 
 @media (min-width: 40rem) and (max-width: 51.99rem) {
   .js .menu { left: auto; right: 0; min-width: 16rem; border-left: 1px solid var(--lijn); }

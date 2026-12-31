@@ -12,7 +12,7 @@ deelbeeld: /assets/nieuws/deelbeeld-bcastene-v2.png
 # Nieuwspagina: aantal berichten meteen zichtbaar (1 uitgelicht plus kaarten); de knop toont er telkens zoveel bij
 nieuws_zichtbaar: 6
 # Vast beeld voor berichten zonder eigen foto
-standaardbeeld: /assets/nieuws/nieuws-clubbeeld.jpg
+standaardbeeld: /assets/nieuws/nieuws-clubbeeld-v2.jpg
 
 # Nieuwsberichten staan in _posts/
 defaults:

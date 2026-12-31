@@ -2,7 +2,7 @@
 title: "BC Astene staat nu ook op Facebook en Instagram"
 date: 2026-12-30 00:01:00 +0100
 description: "Volg ons vanaf nu op Facebook (BC Astene) en Instagram (@bcastene)."
-beeld: /assets/nieuws/nieuws-clubbeeld.jpg
+beeld: /assets/nieuws/nieuws-clubbeeld-v2.jpg
 beeld_breedte: 600
 beeld_hoogte: 450
 volg_iconen: true
