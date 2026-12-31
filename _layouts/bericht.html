@@ -8,6 +8,7 @@ layout: default
 {% else %}
 <span class="knop uit" aria-disabled="true">&lsaquo; Ouder</span>
 {% endif %}
+<a class="knop alle" href="{{ '/nieuws.html' | relative_url }}">Alle nieuws</a>
 {% if page.next %}
 <a class="knop" href="{{ page.next.url | relative_url }}" title="{{ page.next.title | escape }}">Nieuwer &rsaquo;</a>
 {% else %}
@@ -27,5 +28,4 @@ layout: default
 {% endif %}
 {{ content }}
 <p><a class="knop" href="{{ '/lid-worden.html' | relative_url }}">Lid worden</a></p>
-<p><a href="{{ '/nieuws.html' | relative_url }}">Alle nieuws</a></p>
 </article>
