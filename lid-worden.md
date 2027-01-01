@@ -18,7 +18,7 @@ Gewoon langskomen op een speelavond kan (details: zie [speeluren](speeluren.html
 - Het lidgeld bedraagt €40 per persoon.
 - Daarnaast betaal je €1 per speelavond (weekgeld).
 - Ons seizoen loopt van januari tot december, maar je kan op elk moment instappen.
-- Je kan het lidgeld overschrijven op BE60 7390 2023 1470, met je voornaam en naam als mededeling. Je kan ook betalen via Payconiq. De QR-code vind je in de sportzaal.
+- Je kan het lidgeld overschrijven op BE60 7390 2023 1470, met je voornaam en naam als mededeling. Je kan ook betalen met Bancontact. De QR-code vind je in de sportzaal.
 - Een deel van het lidgeld kan je terugkrijgen via je ziekenfonds.
 
 ## Aansluiten
