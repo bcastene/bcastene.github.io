@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "Over de club"
+title: "Badminton in Deinze"
 description: "Badminton Club Astene is een recreatieve badmintonclub voor volwassenen (18+) uit Deinze, al meer dan 25 jaar, oorspronkelijk opgestart door De Ceder in Astene. Iedere volwassene is welkom, met of zonder ervaring."
 permalink: /index.html
 ---
 
-# Badminton Club Astene
+# Badminton Club Astene in Deinze
 
 BC Astene is een recreatieve badmintonclub voor volwassenen (18+) uit Deinze. De club bestaat al meer dan 25 jaar en werd oorspronkelijk opgestart door De Ceder in Astene.
 

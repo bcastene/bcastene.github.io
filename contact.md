@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Contact"
+title: "Contact voor badminton in Deinze"
 description: "Contact met BC Astene? Mail ons of kom langs op een speelavond in de sportzaal van het VTI in Deinze."
 permalink: /contact.html
 ---

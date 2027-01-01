@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "Lid worden en lidgeld"
+title: "Lid worden van een badmintonclub in Deinze"
 description: "Lid worden van BC Astene, een badmintonclub voor volwassenen (18+)? Drie keer vrijblijvend proberen, lidgeld en hoe je je inschrijft."
 permalink: /lid-worden.html
 ---
 
-# Lid worden en lidgeld
+# Lid worden: badminton in Deinze
 
 **BC Astene is een club voor volwassenen: lid worden en komen proberen kan vanaf 18 jaar.**
 

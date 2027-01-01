@@ -1,0 +1,53 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["SportsClub", "SportsOrganization"],
+  "name": "BC Astene",
+  "alternateName": "Badminton Club Astene",
+  "description": "Recreatieve badmintonclub voor volwassenen (18+) in Deinze. Speelavond op woensdag van 20 tot 23u, behalve tijdens de zomerstop (15 juli tot en met 15 augustus) en als 1 januari, 1 november, 24, 25 of 31 december op een woensdag valt.",
+  "sport": "Badminton",
+  "url": "{{ '/' | absolute_url }}",
+  "logo": "{{ '/assets/logo.png' | absolute_url }}",
+  "image": "{{ site.deelbeeld | absolute_url }}",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Leon Declercqstraat 1",
+    "postalCode": "9800",
+    "addressLocality": "Deinze",
+    "addressCountry": "BE"
+  },
+  "location": {
+    "@type": "Place",
+    "name": "Sportzaal VTI Deinze",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Leon Declercqstraat 1",
+      "postalCode": "9800",
+      "addressLocality": "Deinze",
+      "addressCountry": "BE"
+    }
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": "https://schema.org/Wednesday",
+    "opens": "20:00",
+    "closes": "23:00"
+  },
+  "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": {
+      "@type": "Service",
+      "name": "Recreatief badminton",
+      "audience": {
+        "@type": "PeopleAudience",
+        "requiredMinAge": 18
+      }
+    }
+  },
+  "sameAs": [
+    "https://www.facebook.com/profile.php?id=61598381214745",
+    "https://www.instagram.com/bcastene/",
+    "https://whatsapp.com/channel/0029VbDvOpxKGGGKxECZXx1N"
+  ]
+}
+</script>
