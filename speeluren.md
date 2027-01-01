@@ -1,11 +1,13 @@
 ---
 layout: default
 title: "Speeluren en zaal"
-description: "Wanneer en waar speelt BC Astene? Elke woensdagavond van 20 tot 23u, behalve op een aantal vaste dagen en in de zomerstop, in de sportzaal van het VTI in Deinze."
+description: "Wanneer en waar speelt BC Astene, een badmintonclub voor volwassenen (18+)? Elke woensdagavond van 20 tot 23u, behalve op een aantal vaste dagen en in de zomerstop, in de sportzaal van het VTI in Deinze."
 permalink: /speeluren.html
 ---
 
 # Speeluren en zaal
+
+**BC Astene is een club voor volwassenen vanaf 18 jaar.**
 
 ## Wanneer?
 
@@ -19,7 +21,7 @@ De ingang vind je in de Leon Declercqstraat. Parkeren doe je in de straat, niet 
 
 ## Zomerstop
 
-Tijdens de zomer spelen we niet, van 15 juli tot en met 15 augustus. Over de herstart na de zomer verwittigen we de leden per mail.
+Tijdens de zomer spelen we niet, van 15 juli tot en met 15 augustus. Over de herstart na de zomer verwittigen we de leden per mail of via onze socials.
 
 ## Wat breng je mee?
 

@@ -1,11 +1,13 @@
 ---
 layout: default
 title: "Lid worden en lidgeld"
-description: "Lid worden van BC Astene? Drie keer vrijblijvend proberen, lidgeld en hoe je je inschrijft."
+description: "Lid worden van BC Astene, een badmintonclub voor volwassenen (18+)? Drie keer vrijblijvend proberen, lidgeld en hoe je je inschrijft."
 permalink: /lid-worden.html
 ---
 
 # Lid worden en lidgeld
+
+**BC Astene is een club voor volwassenen: lid worden en komen proberen kan vanaf 18 jaar.**
 
 ## Eerst proberen
 
